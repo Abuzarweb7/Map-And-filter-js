@@ -123,6 +123,68 @@
 // Q16
 // Use filter() to keep only numbers greater than 10
 
-let numbers = [5, 12, 3, 20, 15, 11]
-let numArr= numbers.filter(val => val > 10);
-console.log(numArr);
+// let numbers = [5, 12, 3, 20, 15, 11]
+// let numArr= numbers.filter(val => val > 10);
+// console.log(numArr);
+
+
+// Q17
+// Use filter() to remove all falsy values from an array.
+// let trueFalsyArray = [0,1, false,true,"hello",null,undefined,NaN, 42, [],{}];
+// let newArr = trueFalsyArray.filter( val => Boolean(val));
+// console.log(newArr);
+
+
+// Q18
+// Use filter() to get strings that include the word "code".
+// let codeWord = ["learn coding", "javascript", "code editor", "decode"];
+// let newArr = codeWord.filter(coVal => coVal.includes("code"));
+// console.log(newArr);
+
+
+// Q19Use filter() to exclude null or undefined values.
+
+// let val = [1, null, "hello", undefined, 42, false];
+// let newArr = val.filter(arrVal => arrVal !== null && arrVal !==undefined);
+// console.log(newArr);
+
+
+// Q20Use filter() to return products with price less than 100:
+// let price = [{name: "Phone", price: 99}, {name: "Tablet", price: 120}];
+// let newArr = price.filter(pri => pri.price < 100);
+// console.log(newArr);
+
+
+// Q21Use reduce() to sum all numbers in an array: 
+// let arrSum = [1, 2, 3, 4];
+// let sum = arrSum.reduce((acc,val)=>{
+// return acc +val
+// },0)
+// console.log(sum);
+
+
+// Q22
+// Use reduce() to find the maximum number in an array.
+
+    // let numArr = [5, 12, 3, 20, 7];
+    // let newArr = numArr.reduce((acc,val)=>{
+    // return acc > val ? acc : val
+    // },0)
+    // console.log(newArr);
+
+
+
+    // Q23
+    // Use reduce() to count how many times each element appears:
+// let count = ["apple", "banana", "apple", "orange", "banana"];
+
+// let newArr = count.reduce((acc,val)=>{
+// if(acc[val]){
+//     acc[val]++;
+// }
+// else{
+//     acc[val] = 1;
+// }
+// return acc
+// },{})
+// console.log(newArr);
